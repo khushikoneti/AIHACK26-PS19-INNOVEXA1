@@ -1,0 +1,6 @@
+{
+  "name": "Sasyantra",
+  "description": "Smart Predictions. Better Decisions. Higher Profits. AI-intelligent crop price forecasting and agricultural market advisory system for Indian farmers.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,48 @@
+crop,state,district,mandi,distance_km,transport_cost_per_quintal
+Tomato,Andhra Pradesh,Kurnool,Kurnool,18,95
+Tomato,Andhra Pradesh,Annamayya,Madanapalle,64,190
+Tomato,Karnataka,Kolar,Kolar,92,245
+Tomato,Maharashtra,Nashik,Nashik,145,340
+Onion,Maharashtra,Nashik,Lasalgaon,24,110
+Onion,Maharashtra,Pune,Pune,72,210
+Onion,Karnataka,Dharwad,Hubballi,115,280
+Onion,Andhra Pradesh,Kurnool,Kurnool,38,140
+Potato,Uttar Pradesh,Agra,Agra,16,85
+Potato,Uttar Pradesh,Kanpur Nagar,Kanpur,58,175
+Potato,West Bengal,Hooghly,Hooghly,95,250
+Potato,Punjab,Jalandhar,Jalandhar,130,315
+Brinjal,Andhra Pradesh,Kurnool,Kurnool,18,95
+Brinjal,Tamil Nadu,Madurai,Madurai,62,185
+Brinjal,Karnataka,Kolar,Kolar,90,240
+Banana,Tamil Nadu,Tiruchirappalli,Trichy,22,110
+Banana,Maharashtra,Jalgaon,Jalgaon,68,195
+Banana,Andhra Pradesh,YSR Kadapa,Kadapa,48,160
+Mango,Andhra Pradesh,Chittoor,Chittoor,24,130
+Mango,Maharashtra,Ratnagiri,Ratnagiri,85,265
+Mango,Uttar Pradesh,Lucknow,Malihabad,54,185
+Rice,Andhra Pradesh,Guntur,Guntur,22,105
+Rice,Andhra Pradesh,SPSR Nellore,Nellore,68,195
+Rice,Telangana,Nizamabad,Nizamabad,84,230
+Rice,Punjab,Ludhiana,Ludhiana,140,330
+Wheat,Madhya Pradesh,Indore,Indore,20,95
+Wheat,Madhya Pradesh,Bhopal,Bhopal,65,190
+Wheat,Punjab,Ludhiana,Khanna,112,280
+Wheat,Uttar Pradesh,Meerut,Meerut,88,235
+Cotton,Telangana,Adilabad,Adilabad,26,120
+Cotton,Telangana,Warangal,Warangal,62,190
+Cotton,Gujarat,Rajkot,Rajkot,125,310
+Cotton,Maharashtra,Akola,Akola,94,250
+Groundnut,Gujarat,Rajkot,Gondal,28,125
+Groundnut,Gujarat,Junagadh,Junagadh,54,175
+Groundnut,Andhra Pradesh,Anantapur,Anantapur,76,220
+Groundnut,Tamil Nadu,Villupuram,Villupuram,110,285
+Chilli,Andhra Pradesh,Guntur,Guntur,19,115
+Chilli,Telangana,Khammam,Khammam,56,185
+Chilli,Telangana,Warangal,Warangal,88,245
+Chilli,Karnataka,Haveri,Byadgi,132,340
+Maize,Karnataka,Davangere,Davangere,21,95
+Maize,Telangana,Karimnagar,Karimnagar,52,165
+Maize,Bihar,Purnia,Gulabbagh,104,265
+Turmeric,Telangana,Nizamabad,Nizamabad,22,120
+Turmeric,Tamil Nadu,Erode,Erode,74,230
+Turmeric,Maharashtra,Sangli,Sangli,118,305
